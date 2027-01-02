@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; connect-src https://api.github.com; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Scarica Sussurro</title>
+  <link rel="icon" type="image/svg+xml" href="icone/sussurro.svg">
+  <link rel="stylesheet" href="stile.css">
+  <script src="scarica.js" defer></script>
+</head>
+<body>
+  <main class="contenitore">
+    <header class="intestazione">
+      <div class="marchio">
+        <img class="logo" src="icone/sussurro.svg" width="76" height="76" alt="Logo Sussurro">
+        <div>
+          <h1>Sussurro</h1>
+          <p class="sottotitolo">Messaggi e chiamate cifrati, per computer e telefono.</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="riquadro-invito" data-invito hidden aria-label="Invito al server">
+      <div class="invito-valido" data-invito-valido hidden>
+        <div class="invito-testa">
+          <span class="invito-etichetta">Invito pronto</span>
+          <h2>Sei stato invitato su <span class="invito-server" data-nome-server></span></h2>
+        </div>
+
+        <ol class="passi-invito">
+          <li><span class="passo-numero" aria-hidden="true">1</span><span>Scarica l’app qui sotto</span></li>
+          <li><span class="passo-numero" aria-hidden="true">2</span><span>Installala e torna su questa pagina</span></li>
+          <li><span class="passo-numero" aria-hidden="true">3</span><span>Usa l’invito</span></li>
+        </ol>
+
+        <div class="invito-azioni" data-invito-android hidden>
+          <a class="tasto tasto-invito" data-apri-invito>Apri l’invito in Sussurro</a>
+          <button type="button" class="tasto-secondario" data-copia-invito>Copia invito</button>
+          <p class="stato-copia" data-stato-copia role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="invito-azioni" data-invito-desktop hidden>
+          <button type="button" class="tasto tasto-invito" data-copia-invito>Copia invito</button>
+          <p class="aiuto-invito">Dopo aver aperto l’app, premi <strong>«Incolla l’invito»</strong> (su computer il collegamento diretto non esiste).</p>
+          <p class="stato-copia" data-stato-copia role="status" aria-live="polite"></p>
+        </div>
+
+        <p class="invito-ios-nota" data-invito-ios hidden>Su iPhone Sussurro non è disponibile: apri questo invito su Android, Windows o PC Linux.</p>
+      </div>
+
+      <div class="invito-errore" data-invito-errore role="alert" hidden>
+        <p>Questo invito non è completo: chiedi di mandartelo di nuovo</p>
+      </div>
+    </section>
+
+    <section class="sistemi" aria-label="Scegli il sistema operativo">
+      <article class="scheda" data-sistema="windows">
+        <div class="scheda-testa">
+          <div class="icona-sistema" aria-hidden="true">
+            <img src="icone/windows.svg" width="32" height="32" alt="">
+          </div>
+          <div class="titolo-riga">
+            <h2>Windows</h2>
+          </div>
+          <div class="meta-riga">
+            <span class="versione" data-versione hidden></span>
+          </div>
+          <span class="distintivo-dispositivo" hidden>Per questo dispositivo</span>
+        </div>
+        <p class="formato">File <code>.exe</code> (64 bit)</p>
+        <p class="istruzione">Apri il file scaricato e segui l’installatore guidato sul computer.</p>
+        <div class="azione">
+          <a class="tasto" data-scarica href="https://github.com/StefanoBarbaria/Sussurro-App-Windows-Update/releases/latest" rel="noopener noreferrer" aria-label="Scarica Sussurro per Windows">
+            Scarica
+          </a>
+        </div>
+      </article>
+
+      <article class="scheda" data-sistema="android">
+        <div class="scheda-testa">
+          <div class="icona-sistema" aria-hidden="true">
+            <img src="icone/android.svg" width="34" height="34" alt="">
+          </div>
+          <div class="titolo-riga">
+            <h2>Android</h2>
+          </div>
+          <div class="meta-riga">
+            <span class="versione" data-versione hidden></span>
+          </div>
+          <span class="distintivo-dispositivo" hidden>Per questo dispositivo</span>
+        </div>
+        <p class="formato">File <code>.apk</code> per telefono o tablet</p>
+        <p class="istruzione">Apri il file scaricato dal telefono e conferma l’installazione quando richiesto.</p>
+        <div class="azione">
+          <a class="tasto" data-scarica href="https://github.com/Morf69/sussurro-app-android/releases/latest" rel="noopener noreferrer" aria-label="Scarica Sussurro per Android">
+            Scarica
+          </a>
+        </div>
+      </article>
+
+      <article class="scheda" data-sistema="linux">
+        <div class="scheda-testa">
+          <div class="icona-sistema" aria-hidden="true">
+            <img src="icone/linux.svg" width="32" height="32" alt="">
+          </div>
+          <div class="titolo-riga">
+            <h2>PC Linux</h2>
+          </div>
+          <div class="meta-riga">
+            <span class="versione" data-versione hidden></span>
+          </div>
+          <span class="distintivo-dispositivo" hidden>Per questo dispositivo</span>
+        </div>
+        <p class="formato">Archivio <code>.tar.gz</code> (64 bit)</p>
+        <p class="istruzione">Estrai l’archivio scaricato e avvia Sussurro dalla cartella estratta.</p>
+        <div class="azione">
+          <a class="tasto" data-scarica href="https://github.com/Morf69/sussurro-app-linux/releases/latest" rel="noopener noreferrer" aria-label="Scarica Sussurro per PC Linux">
+            Scarica
+          </a>
+        </div>
+      </article>
+
+      <article class="scheda scheda-ios" data-sistema="ios">
+        <div class="scheda-testa">
+          <div class="icona-sistema" aria-hidden="true">
+            <img src="icone/apple.svg" width="32" height="32" alt="">
+          </div>
+          <div class="titolo-riga">
+            <h2>iOS</h2>
+          </div>
+          <div class="meta-riga">
+            <span class="stato-ios">iPhone e iPad</span>
+          </div>
+        </div>
+        <p class="istruzione">iOS non supportato per colpa di Apple Merda</p>
+        <div class="azione azione-sticker">
+          <img class="sticker-ios" src="icone/05_dito_medio.png" width="156" height="156" alt="Mascotte di Sussurro che fa il dito medio">
+        </div>
+      </article>
+    </section>
+
+    <aside class="invito" data-frase-fondo aria-label="Dopo l'installazione">
+      <p>Quando l’app è installata, torna al messaggio con l’invito e usalo per iscriverti.</p>
+    </aside>
+  </main>
+</body>
+</html>
