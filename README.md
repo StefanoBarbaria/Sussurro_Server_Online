@@ -1,3 +1,5 @@
-# Sussurro_Server_Online
+# Sussurro Server
 
-Pacchetti di aggiornamento firmati dei server Sussurro. Nessuna versione pubblicata.
+Pacchetti di aggiornamento firmati dei server Sussurro: si installano dalla dashboard, pagina Aggiornamenti.
+
+Cerchi l'app? [Scarica Sussurro](SCARICA.md)
