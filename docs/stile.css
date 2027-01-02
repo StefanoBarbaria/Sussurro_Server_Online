@@ -497,10 +497,6 @@ h2 {
     min-height: 0;
   }
 
-  .scheda.consigliata {
-    order: -1;
-  }
-
   .invito {
     margin-top: 16px;
     padding: 16px 18px;
